@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+</head>
+<body>
+    <label for="name"> Full Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter Your Full Name.." required>
+    <br>
+    <br>
+    <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+        <br>
+        <br>
+    <label for="password">Password:</label>
+        <input type="password" id="password" name="password"minlength="6" maxlength="20" required>    
+        <br>
+        <br>
+    <label for="feedback-category">Select a category </label>
+        <select id="feedback-category" name="feedback-category" required>
+            <option value="" disabled selected>-- Select a category --</option> 
+            <option value="Shipping">Order Status/Order Updates</option>
+            <option value="Returns/Refunds">Returns/Refunds</option>
+            <option value="product-info">Product Information</option>
+            <option value="website issue">Issue with checkout page</option>
+            <option value="General">General Questions</option>
+        </select>
+        <br>
+        <br>
+    <fieldset>
+        <legend> Preferred contact method </legend>
+        <label for="email-contact">
+            <input type="radio" id="email-contact" name="contact" value="email" checked>Email
+        </label>
+        <label for="phone-contact">
+            <input type="radio" id="phone-contact" name="contact" value="phone">Phone
+        </label>
+    </fieldset><br>
+    <fieldset>
+        <legend>Which features are you most interested in the future(Select all that apply)</legend>
+        <label>
+            <input type="checkbox" name="rewards-program" value="yes"> Rewards Program(Earns points on purchases)
+        </label><br>
+        <label>
+            <input type="checkbox" name="Wishlist" value="yes"> Create a Wishlist and share it with friends
+        </label><br>
+        <label>
+            <input type="checkbox" name="payment" value="yes">Create a one click payment like apple pay,google pay
+        </label><br>
+        <label>
+            <input type="checkbox" name="back-in-stock" value="yes"> Back in stock email alerts
+        </label><br>
+        <label>
+            <input type="checkbox" name="Subscribe" value="yes"> Subscribe & Save discount 
+        </label>
+    </fieldset><br>
+    <br>
+    <label for="comments"> Comments </label>
+        <input type="textarea" id="comments" name="comments"placeholder="enter your comments here.."> <br>
+        <br>
+    <label for="submit"> Submit</label>
+        <input type="button" id="submit" name="submit" required> 
+</body>
+</html>
